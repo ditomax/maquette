@@ -22,12 +22,12 @@ _Result of the harden stage. Review against the maquette checklist (not diff-bas
 
 ## 2. Findings
 
-<!-- Checklist: happy path per slice · empty states · wrong input · text quality (spelling, vocabulary from plan §2) · no placeholders / lorem ipsum · "sample data" label present if data is synthetic · guardrails from 10-seed.md §5 respected · nothing from 20-plan.md §7 (out of scope) accidentally half-built.
+<!-- Checklist: happy path per slice · empty states · wrong input · text quality (spelling, vocabulary from plan §2) · no placeholders / lorem ipsum · "sample data" label present if data is synthetic · short UX audit (checklists/ui-ux.md §5: step ceiling, primary action, states, three accessibility basics) · guardrails from 10-seed.md §5 respected · nothing from 20-plan.md §7 (out of scope) accidentally half-built.
      Confidence: high = reproduced; medium = observed, cause presumed. Low-confidence findings do NOT go here but into §5. -->
 
 | No. | Slice | Finding | Severity | Confidence | Decision |
 | --- | --- | --- | --- | --- | --- |
-| F1 | S1 | <…> | <high | medium | low> | <high | medium> | <fix | leave: <reason>> |
+| F1 | S1 | <…> | <high | medium | low> | <high | medium> | <fix | leave: <reason> | leave → cU-new (UX finding for build)> |
 
 ## 3. Fixes
 

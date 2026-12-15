@@ -1,6 +1,6 @@
 ---
 name: maquette-harden
-version: "0.3"
+version: "0.4"
 description: >
   Stage 5 of the maquette suite. Reviews the prototype in vcode/ against a short
   demo checklist (not diff-based), calibrates findings by confidence, fixes within a
@@ -28,7 +28,7 @@ Start the prototype with the "How to start" lines from `40-build.md`. If that fa
 
 ### 2. Review (§2) — the checklist
 
-For every built slice: happy path per acceptance criterion · empty state · wrong/odd input · text quality (spelling, vocabulary from `20-plan.md` §2, project language) · no placeholders or lorem ipsum · "sample data" label present if data is synthetic · guardrails from `10-seed.md` §5 respected · nothing from `20-plan.md` §7 (out of scope) accidentally half-built · every extra item a profile checklist adds.
+For every built slice: happy path per acceptance criterion · empty state · wrong/odd input · text quality (spelling, vocabulary from `20-plan.md` §2, project language) · no placeholders or lorem ipsum · "sample data" label present if data is synthetic · **short UX audit** (`checklists/ui-ux.md` §5): steps within the flow's ceiling, one clear primary action per screen, the states the plan shows, the three accessibility basics — a UX finding left open gets the decision `leave → cU-new` so the brief carries it to build as a candidate · guardrails from `10-seed.md` §5 respected · nothing from `20-plan.md` §7 (out of scope) accidentally half-built · every extra item a profile checklist adds.
 
 **Confidence calibration:** record a finding in §2 only if you reproduced it (high) or observed it with a probable cause (medium). Suspicions go to §5 "uncertain, not fixed" — never into the fix list. Severity: high = the demo breaks or misleads; medium = visible but explainable; low = cosmetic.
 

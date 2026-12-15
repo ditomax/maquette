@@ -1,6 +1,6 @@
 ---
 name: maquette
-version: "0.7"
+version: "0.8"
 description: >
   Director of the maquette suite — takes one idea to a clickable model in six stages
   (sparring → plan-board → design-3 → build → harden → brief), keeping all results

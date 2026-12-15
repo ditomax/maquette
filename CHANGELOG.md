@@ -1,5 +1,12 @@
 # Changelog — maquette
 
+## 0.8.0 — 2026-12-15
+**UI/UX in the maquette** — the flow is shaped lean where it is first designed:
+- New checklist `ui-ux.md`: efficiency questions per flow, states, three accessibility basics, short UX audit (the light form of build's checklist).
+- Plan-board gives every slice flow a step ceiling (new question P10).
+- Design-3 checks each variant for a clear primary action, the step ceiling and the basics; build builds the basics in.
+- Harden runs a short UX audit; what stays open reaches build through the brief.
+
 ## 0.7.3 — 2026-11-10
 **Disclaimer** — the suite is a set of guidelines; whoever runs it is responsible for the results:
 - New `DISCLAIMER.md`, linked from the README.

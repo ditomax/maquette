@@ -1,6 +1,6 @@
 ---
 name: maquette-plan-board
-version: "0.7"
+version: "0.8"
 description: >
   Stage 2 of the maquette suite. Turns 10-seed.md into 20-plan.md: a short grilling
   of the candidate requirements, then a review board (product, design, engineering)
@@ -42,7 +42,7 @@ Auto-decisions must be reversible in build; anything else is a fork.
 
 ### 3. Slices (§10)
 
-Cut 3–5 vertical slices; S1 is the scope sentence from `10-seed.md` §2 Q4. Each slice: what it shows, its flow in one line (step → step → result, from the walk-through), **one** acceptance criterion a non-developer can check by clicking, requirement IDs. Read the acceptance criteria back one by one — they are the requirements build will be measured against. Workshop mode builds S1–S3 at most — mark S4+ "if time allows". Write the three technical lines (stack, start command, data source).
+Cut 3–5 vertical slices; S1 is the scope sentence from `10-seed.md` §2 Q4. Each slice: what it shows, its flow in one line (step → step → result, from the walk-through) with a **step ceiling** (`checklists/ui-ux.md` §2 — ask once per slice, **P10**: "which step can go, which can become a default?"; a removed step shortens the flow, a default becomes a `cU` row), **one** acceptance criterion a non-developer can check by clicking, requirement IDs. Read the acceptance criteria back one by one — they are the requirements build will be measured against. Workshop mode builds S1–S3 at most — mark S4+ "if time allows". Write the three technical lines (stack, start command, data source).
 
 ### 3b. Register coverage (only with `contract_in: register/1`)
 

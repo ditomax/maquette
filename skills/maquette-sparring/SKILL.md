@@ -1,6 +1,6 @@
 ---
 name: maquette-sparring
-version: "0.7"
+version: "0.8"
 description: >
   Stage 1 of the maquette suite. Sparring partner for one idea: frame it, ask the
   forcing questions, challenge its premises, show three directions before the user

@@ -1,6 +1,6 @@
 ---
 name: maquette-design-3
-version: "0.3"
+version: "0.4"
 description: >
   Stage 3 of the maquette suite. Reads the plan's context back, then produces three
   deliberately different design variants of slice S1 as standalone HTML files plus a
@@ -30,7 +30,7 @@ Who, job to be done, user flow of S1 and edge cases were elicited in sparring an
 
 Write three **self-contained** HTML files (inline CSS, inline JS, no external fonts or CDNs, no build step) showing slice S1 with realistic sample data in the project language — no lorem ipsum, no "Example 1". Discovery mode: S1 and S2.
 
-**Anti-convergence rule:** the three must differ in all of typeface family, colour world and layout structure, and in *character* (e.g. sober/tabular · visual/card-based · guided/stepwise). If two feel alike, redo one. State one line per variant why it fits §1.
+**Anti-convergence rule:** the three must differ in all of typeface family, colour world and layout structure, and in *character* (e.g. sober/tabular · visual/card-based · guided/stepwise). If two feel alike, redo one. State one line per variant why it fits §1, and one line how it meets `checklists/ui-ux.md` — one clear primary action (Fitts), the slice's step ceiling, the three accessibility basics (§4).
 
 **With a corporate-design profile:** typeface and colours are fixed by the profile; the three variants then must differ in layout structure, density and flow instead. Say so in §2.
 

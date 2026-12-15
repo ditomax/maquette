@@ -1,6 +1,6 @@
 # maquette — Every question the skillset asks a human
 
-**Version 5 (maquette 0.7.2).** One row per question, in the order it is asked. **The IDs are stable identifiers** — `profile/questions.md` (setup skill) refers to them; renumbering is a breaking change. "Prefilled from" names the earlier file that already answers it; with a register (contract register/1) or a shortlist entry (contract H1) those rows are read back and confirmed in one block, never re-asked. "—" means the question is this stage's own. Mode column: W = workshop, D = discovery, both if empty.
+**Version 6 (maquette 0.8.0).** One row per question, in the order it is asked. **The IDs are stable identifiers** — `profile/questions.md` (setup skill) refers to them; renumbering is a breaking change. "Prefilled from" names the earlier file that already answers it; with a register (contract register/1) or a shortlist entry (contract H1) those rows are read back and confirmed in one block, never re-asked. "—" means the question is this stage's own. Mode column: W = workshop, D = discovery, both if empty.
 
 ## Director (`maquette`) — first call only
 
@@ -59,6 +59,7 @@ With a complete H1 entry sparring asks **3 own questions of substance** (Q1 evid
 | F1 | Product fork (at most one), e.g. live data with loading time, or a frozen dataset with a date? | | — | §9 |
 | F2 | Design fork (at most one), e.g. projector or own laptop? | | profile design rules decided here | §9 |
 | F3 | Engineering fork (at most one), e.g. live fetch or a file in the folder? | | profile IT constraints are hard limits | §9 |
+| P10 | Per slice: which step can go, which can become a default? — then the step ceiling for the flow line | | 10-seed §7 walk-through | §10 flow, cU rows |
 | P7 | Acceptance criteria per slice — read back one by one: right? | | — | §10 |
 | P9 | Register coverage — here is every R-ID with shown · faked · not shown (later) · out and the count line: right? Any MUST you want shown after all? | | 20-plan coverage draft | Register coverage |
 | P8 | Do you approve the plan — yes, with changes, or redo? (gate) | W 1 round / D 2 | — | §12 |

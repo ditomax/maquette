@@ -26,13 +26,13 @@ _Result of the design-3 stage. Three deliberately different variants as standalo
 
 ## 2. Variants
 
-<!-- Anti-convergence rule: the three variants MUST differ in typeface, colour world and layout. One line of reasoning why each variant fits §1. -->
+<!-- Anti-convergence rule: the three variants MUST differ in typeface, colour world and layout. One line of reasoning why each variant fits §1; one line on primary action, step ceiling and the three accessibility basics (checklists/ui-ux.md). -->
 
-| Variant | Character | Typeface | Colour world | Layout | Fits because |
-| --- | --- | --- | --- | --- | --- |
-| A | <e.g. "sober, table first"> | <…> | <…> | <…> | <…> |
-| B | <e.g. "visual, card first"> | <…> | <…> | <…> | <…> |
-| C | <e.g. "guided, one step per screen"> | <…> | <…> | <…> | <…> |
+| Variant | Character | Typeface | Colour world | Layout | Fits because | UI/UX check |
+| --- | --- | --- | --- | --- | --- | --- |
+| A | <e.g. "sober, table first"> | <…> | <…> | <…> | <…> | <primary action · steps n/ceiling · basics ok / which fails> |
+| B | <e.g. "visual, card first"> | <…> | <…> | <…> | <…> | <…> |
+| C | <e.g. "guided, one step per screen"> | <…> | <…> | <…> | <…> | <…> |
 
 **All three show the same content:** slice S1 with realistic sample data, no lorem ipsum.
 

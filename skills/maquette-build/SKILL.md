@@ -1,6 +1,6 @@
 ---
 name: maquette-build
-version: "0.7"
+version: "0.8"
 description: >
   Stage 4 of the maquette suite. Builds the prototype in vcode/ one vertical slice
   at a time from 20-plan.md and 30-design.md, checks each slice against its
@@ -43,6 +43,7 @@ Two sentences, in the user's language: the build team now works through the plan
 
 - Guardrails from `10-seed.md` §5 are hard limits (e.g. no real personal data).
 - Keep the UI text in the project language and the vocabulary from `20-plan.md` §2.
+- Build the three accessibility basics in from the start (`checklists/ui-ux.md` §4): readable contrast, visible labels, every step doable by keyboard.
 - If a slice cannot be built as planned, say so, propose the smallest cut, and record the deviation — do not silently change scope.
 - No hidden network calls; if the maquette fetches anything live, it must be in the plan and visible in the UI.
 - No secret in a command, a commit, `vcode/` code or `vcode/data/`; never commit with `--no-verify`.

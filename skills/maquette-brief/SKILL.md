@@ -1,6 +1,6 @@
 ---
 name: maquette-brief
-version: "0.7"
+version: "0.8"
 description: >
   Stage 6 of the maquette suite. Writes 60-brief.md — a three-minute demo script,
   an honest can/cannot list, the handover to build (contract H2/3 — build intake
@@ -34,7 +34,7 @@ Merge `20-plan.md` §7, `40-build.md` "Known gaps" and `50-harden.md` §5 into o
 
 ### 3. Handover to build (Part 3)
 
-- Renumber all candidates per prefix (cF-, cU-, cNF- each from 1, no gaps): `20-plan.md` §3–5 first, then `40-build.md` "Requirements discovered"; keep `Origin`; mark each shown / partial / not shown from the build log and harden verdict.
+- Renumber all candidates per prefix (cF-, cU-, cNF- each from 1, no gaps): `20-plan.md` §3–5 first, then `40-build.md` "Requirements discovered", then the `50-harden.md` findings decided `leave → cU-new` (Origin: harden F<n>); keep `Origin`; mark each shown / partial / not shown from the build log and harden verdict.
 - **Register and coverage** (H2/3; with `contract_in: register/1`): copy the register's Register table **completely** — every column, every row — plus every R-ID under its Out of scope (columns the register's Out of scope table lacks stay "—"; never fill them from an older register or the draft), and the new items of origin `maquette` (plan coverage, and `R-?` rows from `40-build.md`, numbered on in the `R-M<n>` namespace). Add the **final** coverage per row: start from the plan's coverage table and correct it from the build log and the harden verdict (planned `shown` but the slice was not built → `not shown (later)`, reason "slice S<n> not built"; shown but stubbed → `faked`). Copy the project context build needs verbatim: outcome, K.o. decisions, frame *Users and scale*, the V5 and V6 notes, "Complete" line. Close with the count line (register items · rows · MUST with explicit status · new items) — a missing R-ID blocks writing. A newer register the Director could not take over is named here with its delta. Without a register write "No register — contract_in: <value>". The two status vocabularies are separate: candidates are shown / partial / not shown (the maquette's own requirements), coverage is shown / faked / not shown (later) / out (the register's items); `faked` is not `partial` — say which candidate fakes it.
 - In the candidate table, the column *Register* keeps each candidate's R-ID (or `model only`).
 - Guardrails: copy `10-seed.md` §5 verbatim with origin `seed`, add anything 20/40/50 or the profile added; never drop one — build turns them into NF requirements.

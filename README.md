@@ -79,6 +79,7 @@ maquette/
   examples/            fictitious finished results — a seed and a brief (Example GmbH)
   maquettes/           the users' work, one subfolder per maquette (not in the repo)
   templates/           one template per result file (binding content definition)
+  checklists/          ui-ux.md — flow efficiency, states and three accessibility basics (plan-board, design-3, harden)
   skills/
     maquette/          Director
     maquette-sparring/

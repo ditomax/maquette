@@ -82,11 +82,11 @@ _Result of the plan-board stage. The structure follows the Concept Authoring Man
 
 ## 10. Slices
 
-<!-- 3–5 vertical slices, each demonstrable on its own. S1 is the scope sentence from 10-seed.md §2 Q4. Flow comes from the walk-through in 10-seed.md §7. Each slice has exactly one acceptance criterion that build checks with a smoke test. -->
+<!-- 3–5 vertical slices, each demonstrable on its own. S1 is the scope sentence from 10-seed.md §2 Q4. Flow comes from the walk-through in 10-seed.md §7, with its step ceiling (checklists/ui-ux.md §2). Each slice has exactly one acceptance criterion that build checks with a smoke test. -->
 
 | Slice | Shows | Flow | Acceptance criterion | Requirements |
 | --- | --- | --- | --- | --- |
-| S1 | <…> | <step → step → result> | <one sentence, checkable by clicking> | cF-1, cU-1 |
+| S1 | <…> | <step → step → result (≤ n steps)> | <one sentence, checkable by clicking> | cF-1, cU-1 |
 | S2 | <…> | <…> | <…> | <…> |
 
 **Technical essentials:** <stack, start command, data source — three lines, no architecture chapter>
